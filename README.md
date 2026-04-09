@@ -15,7 +15,7 @@ This project demonstrates how AI outputs can be adapted based on user learning l
 
 ## Tools Used
 - ChatGPT  
-
+- Gemini
 ## Example
 Same topic → Different outputs based on user level:
 - Beginner → Simple explanation  
